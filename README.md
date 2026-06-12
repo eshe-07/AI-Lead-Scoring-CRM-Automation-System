@@ -157,16 +157,14 @@ The workflow reduced manual lead processing by automating qualification, CRM upd
 
 ### Complete Workflow
 
-(Add workflow screenshot)
+<img width="638" height="568" alt="image" src="https://github.com/user-attachments/assets/4276a8cd-379b-4b76-bfbc-8aa084cafd85" />
 
-### Lead Classification Logic
-
-(Add routing/condition screenshot)
 
 ### Notion CRM Integration
 
-(Add CRM screenshot)
+<img width="1671" height="430" alt="image" src="https://github.com/user-attachments/assets/7e5d870d-5bca-4f2f-98d6-64f35751c325" />
+
 
 ### Automated Email Workflow
 
-(Add Gmail integration screenshot)
+<img width="520" height="646" alt="image" src="https://github.com/user-attachments/assets/2cd8ba7f-069a-4510-9a9f-058a10477b9b" />
